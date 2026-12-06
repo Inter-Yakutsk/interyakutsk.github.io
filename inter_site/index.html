@@ -1,0 +1,89 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090711"><title>INTER — компьютерный клуб</title><style>
+:root{--bg:#090711;--panel:#171225;--line:#392653;--purple:#9857ef;--muted:#aaa1ba}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#51228b44,transparent 35%),#090711;color:#faf7ff;font:16px/1.55 Inter,system-ui,sans-serif}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}a{color:inherit;text-decoration:none}header{position:sticky;top:0;background:#0b0815df;backdrop-filter:blur(15px);border-bottom:1px solid #392653;z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:1000;letter-spacing:-1px}.logo b{color:#bd8aff}.links{display:flex;gap:28px;color:#c5bbd5;font-size:14px}.btn{display:inline-block;padding:12px 19px;border-radius:12px;background:linear-gradient(120deg,#9857ef,#5e2bb4);font-weight:800;box-shadow:0 8px 30px #7435c544;border:1px solid #bd8aff55}.btn.alt{background:#ffffff08;box-shadow:none;border-color:#523b70}.hero{padding:90px 0 70px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;min-height:570px}.eyebrow,.kicker{color:#c39bff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:900}.eyebrow{display:inline-block;padding:8px 13px;border:1px solid #523b70;border-radius:99px;background:#1a1228}h1{font-size:clamp(54px,7vw,88px);line-height:.96;letter-spacing:-5px;margin:25px 0}.grad{background:linear-gradient(90deg,#fff,#c69cff,#8e4de3);color:transparent;background-clip:text}.hero p,.muted{color:var(--muted);max-width:500px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.art{height:370px;display:grid;place-items:center;position:relative}.monitor{width:min(420px,95%);height:285px;border:1px solid #a56aff88;border-radius:24px;background:linear-gradient(145deg,#28183f,#0e0b17);box-shadow:0 25px 80px #0009,0 0 50px #8543d944;display:grid;place-items:center;transform:rotate(-4deg);position:relative}.monitor:before{content:"";position:absolute;inset:18px;border:7px solid #332447;border-radius:13px;background:radial-gradient(circle,#7138b7,#171025 65%)}.monitor strong{z-index:1;font-size:60px;letter-spacing:-5px;text-shadow:0 0 30px #c79aff}.monitor strong span{color:#c79aff}.stand{position:absolute;bottom:15px;width:80px;height:55px;background:linear-gradient(90deg,#2c203c,#7b6192,#2c203c);clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)}.chip{position:absolute;padding:12px 15px;border:1px solid #523b70;border-radius:13px;background:#171126;font-weight:800;box-shadow:0 0 25px #8d4de344}.chip.one{right:0;top:24px}.chip.two{left:0;bottom:28px}.chip b{color:#c79aff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat,.card,.result{background:linear-gradient(145deg,#191329,#100d19);border:1px solid var(--line);border-radius:18px;padding:22px}.stat strong{font-size:27px;display:block}.stat span,.small{font-size:12px;color:var(--muted)}section{padding:88px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.head h2{font-size:clamp(34px,4.5vw,52px);letter-spacing:-2px;line-height:1;margin:10px 0}.head p{color:var(--muted);max-width:400px}.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:26px}.card.hot{border-color:#9c61f0;box-shadow:0 0 35px #8144d52a}.price{font-size:40px;font-weight:950;margin:13px 0}.price small{font-size:14px;color:#b9aecb}.card p{color:var(--muted);font-size:13px;min-height:40px}.card .btn{display:block;text-align:center;margin-top:20px}.tournament{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature{padding:30px;border-radius:22px;border:1px solid #8754c7;background:radial-gradient(circle at 85% 10%,#602b9666,transparent 45%),#171126;display:flex;flex-direction:column;justify-content:space-between;min-height:310px}.feature h3{font-size:38px;line-height:1.05;margin:20px 0}.winner{font-size:22px;font-weight:900}.winner span{color:#c49aff;font-size:12px;display:block}.result{padding:27px}.row{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-top:1px solid var(--line);font-weight:800}.row em{font-size:12px;color:#c49aff;font-style:normal}.cta{border:1px solid #65428a;border-radius:22px;padding:34px;background:radial-gradient(ellipse at 90% 50%,#5e2e9b55,transparent 50%),#171126;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font-size:clamp(28px,4vw,42px);margin:7px 0}.cta p{color:var(--muted);margin:0}footer{border-top:1px solid var(--line);padding:30px 0;color:#a69bb7;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0 45px}.art{height:300px}.monitor{height:230px}.monitor strong{font-size:48px}.stats{grid-template-columns:1fr}.prices,.tournament{grid-template-columns:1fr}.head{display:block}.head p{margin-top:15px}.cta{display:block}.cta .btn{margin-top:20px}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#100d19;flex-direction:column}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}section{padding:65px 0}h1{letter-spacing:-3px}}
+
+.drinks-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.drink-card{background:linear-gradient(145deg,#191329,#100d19);border:1px solid var(--line);border-radius:16px;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:96px}.drink-info{display:flex;align-items:center;gap:14px;min-width:0}.drink-card img{width:68px;height:68px;object-fit:cover;border-radius:12px;border:1px solid #523b70;background:#100d19;flex:none}.drink-card strong{font-size:16px}.drink-card span{color:#c79aff;font-weight:900;font-size:20px;white-space:nowrap}.drink-note{color:var(--muted);font-size:13px;margin-top:18px}.catalog-group{margin-top:30px}.catalog-group h3{font-size:23px;margin:0 0 15px;color:#e9ddff}.catalog-group .kicker{margin-bottom:7px}.catalog-group:first-of-type{margin-top:0}.price-wrap{overflow-x:auto;border:1px solid #523b70;border-radius:18px;background:linear-gradient(145deg,#171225,#0e0b17);box-shadow:0 12px 40px #0005}
+.price-table{width:100%;border-collapse:collapse;min-width:720px;text-align:center}
+.price-table th,.price-table td{padding:15px 13px;border-bottom:1px solid #392653;border-right:1px solid #392653}
+.price-table th{background:#211633;color:#e8dcff;font-size:13px;letter-spacing:.5px}
+.price-table th:first-child,.price-table td:first-child{text-align:left;padding-left:20px;min-width:210px}
+.price-table td:first-child{color:#d8cde9;font-weight:650}
+.price-table td:not(:first-child){color:#cbb8e8;font-size:20px;font-weight:800}
+.price-table tr:last-child td{border-bottom:0}
+.price-table th:last-child,.price-table td:last-child{border-right:0}
+.ps-price{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.ps-card{border:1px solid #523b70;border-radius:18px;background:#151020;padding:24px}
+.ps-card h3{margin:0 0 15px;font-size:20px}
+.ps-card .price-table{min-width:0}
+.hours-note{margin-top:18px;padding:17px 20px;border:1px solid #523b70;border-radius:15px;background:#171126;color:#d9c9f0;display:flex;gap:24px;flex-wrap:wrap}
+.hours-note strong{color:#c79aff}
+@media(max-width:760px){.drinks-grid{grid-template-columns:1fr}.ps-price{grid-template-columns:1fr}.price-table{min-width:670px}.price-table th,.price-table td{padding:12px 10px}.price-table td:not(:first-child){font-size:18px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#top">INTER</a><nav class="links" id="links"><a href="#prices">Цены</a><a href="#drinks">Напитки</a><a href="#tournaments">Турниры</a><a href="#contacts">Контакты</a></nav><a class="btn" href="https://t.me/InterGamingClub" target="_blank">Мы в Telegram ↗</a><button class="menu" id="menu">☰</button></div></header>
+<main id="top"><div class="wrap">
+<div class="hero"><div><div class="eyebrow">● COMPUTER CLUB · YAKUTSK</div><h1>ИГРАЙ.<br><span class="grad">ПОБЕЖДАЙ.</span></h1><p>Компьютерный клуб в Якутске для тех, кто любит играть на победу. Выбирай свой зал, собирай команду и проводи время в INTER.</p><div class="actions"><a class="btn" href="#prices">Посмотреть цены ↗</a><a class="btn alt" href="#tournaments">Турниры и результаты</a></div></div><div class="art"><div class="monitor"><strong>INTER</strong></div><div class="stand"></div><div class="chip one">READY TO <b>PLAY</b> ✦</div><div class="chip two"><b>25</b> игровых ПК · 24/7</div></div></div>
+<div class="stats"><div class="stat"><strong>25 ПК</strong><span>Игровое пространство</span></div><div class="stat"><strong>24/7</strong><span>Клуб открыт круглосуточно</span></div><div class="stat"><strong>4 зоны</strong><span>Общий зал · Bootcamp · Duo · Solo</span></div></div>
+
+<section id="prices">
+ <div class="head"><div><div class="kicker">ТВОЁ ВРЕМЯ — ТВОЯ ИГРА</div><h2>ЦЕНЫ И ТАРИФЫ</h2></div><p>Выбирай зал и формат игры. Все цены указаны в рублях.</p></div>
+ <div class="price-wrap">
+  <table class="price-table" aria-label="Прайс компьютерного клуба INTER">
+   <thead><tr><th>ПРАЙС</th><th>ОБЩИЙ ЗАЛ</th><th>BOOTCAMP</th><th>DUO</th><th>SOLO</th></tr></thead>
+   <tbody>
+    <tr><td>1 час</td><td>130 ₽</td><td>150 ₽</td><td>180 ₽</td><td>200 ₽</td></tr>
+    <tr><td>Пакет 3 часа</td><td>350 ₽</td><td>400 ₽</td><td>500 ₽</td><td>550 ₽</td></tr>
+    <tr><td>Пакет 5 часов</td><td>500 ₽</td><td>650 ₽</td><td>750 ₽</td><td>800 ₽</td></tr>
+    <tr><td>Пакет день</td><td>720 ₽</td><td>900 ₽</td><td>1 000 ₽</td><td>1 200 ₽</td></tr>
+    <tr><td>Пакет ночь будни</td><td>750 ₽</td><td>950 ₽</td><td>1 100 ₽</td><td>1 300 ₽</td></tr>
+    <tr><td>Пакет ночь ПТ/СБ</td><td>850 ₽</td><td>1 100 ₽</td><td>1 300 ₽</td><td>1 600 ₽</td></tr>
+    <tr><td>Пакет 24 часа будни</td><td>1 100 ₽</td><td>1 600 ₽</td><td>1 800 ₽</td><td>2 300 ₽</td></tr>
+    <tr><td>Пакет 24 часа ПТ/СБ</td><td>1 200 ₽</td><td>1 700 ₽</td><td>2 000 ₽</td><td>2 600 ₽</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <div class="ps-price">
+  <div class="ps-card"><div class="kicker">PLAYSTATION</div><h3>PS ЗОНА</h3>
+   <table class="price-table"><tbody>
+    <tr><td>1 час день</td><td>400 ₽</td></tr>
+    <tr><td>3 часа день</td><td>1 000 ₽</td></tr>
+    <tr><td>1 час ночь</td><td>500 ₽</td></tr>
+   </tbody></table>
+  </div>
+  <div class="ps-card"><div class="kicker">РАСПИСАНИЕ</div><h3>ДЕНЬ И НОЧЬ</h3>
+   <p class="muted" style="font-size:16px;margin:0">День: <strong style="color:#c79aff">08:00–21:00</strong></p>
+   <p class="muted" style="font-size:16px;margin:8px 0 0">Ночь: <strong style="color:#c79aff">21:00–08:00</strong></p>
+   <p class="small" style="margin-top:18px">ПТ/СБ — пятница и суббота.</p>
+  </div>
+ </div>
+ <div class="hours-note"><span>⏱ <strong>Клуб работает 24/7</strong></span><span>📍 Якутск, ул. Кулаковского, 44г</span></div>
+</section>
+
+<section id="drinks">
+ <div class="head"><div><div class="kicker">МЕНЮ КЛУБА</div><h2>НАПИТКИ И СНЕКИ</h2></div><p>Выбирай напиток или перекус — цены указаны в рублях.</p></div>
+ <div class="catalog-group"><div class="kicker">ОСВЕЖИСЬ И ЗАРЯДИСЬ</div><h3>Напитки</h3>
+  <div class="drinks-grid">
+   <div class="drink-card"><div class="drink-info"><img src="assets/burn.webp" alt="Burn" loading="lazy"><strong>Burn</strong></div><span>250 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/lit-energy.webp" alt="Lit Energy" loading="lazy"><strong>Lit Energy</strong></div><span>200 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/flush.webp" alt="Flush" loading="lazy"><strong>Flush</strong></div><span>170 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/jaguar.webp" alt="Jaguar" loading="lazy"><strong>Jaguar</strong></div><span>140 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/cola-2l.webp" alt="Cola 2L" loading="lazy"><strong>Cola 2L</strong></div><span>350 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/cola-1l.webp" alt="Cola 1L" loading="lazy"><strong>Cola 1L</strong></div><span>180 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/cola-can.webp" alt="Cola ЖБ" loading="lazy"><strong>Cola ЖБ</strong></div><span>120 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/sprite-2l.webp" alt="Sprite 2L" loading="lazy"><strong>Sprite 2L</strong></div><span>350 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/sprite-1l.webp" alt="Sprite 1L" loading="lazy"><strong>Sprite 1L</strong></div><span>180 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/sprite-can.webp" alt="Sprite ЖБ" loading="lazy"><strong>Sprite ЖБ</strong></div><span>120 ₽</span></div>
+  </div>
+ </div>
+ <div class="catalog-group"><div class="kicker">ПЕРЕКУС ВО ВРЕМЯ ИГРЫ</div><h3>Снеки</h3>
+  <div class="drinks-grid">
+   <div class="drink-card"><div class="drink-info"><img src="assets/snickers.webp" alt="Snickers" loading="lazy"><strong>Snickers</strong></div><span>150 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/doshirak.webp" alt="Doshirak" loading="lazy"><strong>Doshirak</strong></div><span>100 ₽</span></div>
+   <div class="drink-card"><div class="drink-info"><img src="assets/good-mix.webp" alt="Good Mix" loading="lazy"><strong>Good Mix</strong></div><span>100 ₽</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="tournaments"><div class="head"><div><div class="kicker">PLAY TO WIN</div><h2>ТУРНИРЫ И РЕЗУЛЬТАТЫ</h2></div><p>Локальные соревнования, командная игра и борьба за призовые места.</p></div><div class="tournament"><article class="feature"><div><div class="kicker">● ПОСЛЕДНИЙ РЕЗУЛЬТАТ · CS2</div><h3>INTER<br>2×2 TOURNAMENT</h3><p class="muted">Восемь команд приняли участие в соревновании. Спасибо всем игрокам за борьбу!</p></div><div class="winner"><span>ЧЕМПИОНЫ ТУРНИРА</span>♛ Ping Diff</div></article><div class="result"><h3>Итоги турнира</h3><p class="small">CS2 · Формат 2 на 2 · 6 декабря 2026</p><div class="row"><span>🥇 Ping Diff</span><em>Чемпионы</em></div><div class="row"><span>Формат 2 на 2</span><em>CS2</em></div><p class="small">Следи за анонсами следующих турниров и регистрацией в нашем Telegram-канале.</p><a class="btn alt" style="display:block;text-align:center" href="https://t.me/InterGamingClub" target="_blank">Следить за турнирами ↗</a></div></div></section>
+<section id="contacts"><div class="cta"><div><div class="kicker">FIND YOUR GAME</div><h2>УВИДИМСЯ В INTER?</h2><p>Залетай в клуб или напиши нам, чтобы уточнить свободные места.</p></div><a class="btn" href="https://t.me/InterGamingClub" target="_blank">Открыть Telegram ↗</a></div></section>
+</div></main><footer><div class="wrap foot"><div><div class="logo">INTER</div>Компьютерный клуб · Якутск</div><div>Кулаковского, 44г · <a href="https://t.me/InterGamingClub" target="_blank">Telegram @InterGamingClub ↗</a></div><div>© 2026 INTER</div></div></footer>
+<script>const m=document.getElementById('menu'),l=document.getElementById('links');m.onclick=()=>{l.classList.toggle('open');m.textContent=l.classList.contains('open')?'×':'☰'};l.querySelectorAll('a').forEach(a=>a.onclick=()=>{l.classList.remove('open');m.textContent='☰'});</script></body></html>
